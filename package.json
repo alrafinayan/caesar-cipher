@@ -1,0 +1,17 @@
+{
+  "name": "caesar-cipher",
+  "version": "1.0.0",
+  "description": "Caesar cipher encoder and decoder with any shift.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "cipher",
+    "cryptography",
+    "education",
+    "javascript"
+  ],
+  "author": "Al Rafi Nayan",
+  "license": "MIT"
+}
